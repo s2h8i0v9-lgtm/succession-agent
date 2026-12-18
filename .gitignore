@@ -1,0 +1,10 @@
+# Never commit secrets or real data
+.env
+*.key
+secrets*
+credentials*.json
+.clasp.json
+real_data/
+*.real.xlsx
+*.real.csv
+.DS_Store
