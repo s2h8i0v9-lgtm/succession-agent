@@ -1,0 +1,32 @@
+employee_id,current_title,job_level,department,province,years_total_experience,people_leadership_years,perf_rating_current,perf_rating_prior,potential_rating,aspiration,certifications,last_updated
+E001,VP Engineering,6,Engineering,ON,22,12,3,3,1,Open,,2026-11-20 00:00:00
+E002,Data Engineering Lead,3,Data,ON,14,5,3,2,2,Open,,2026-11-20 00:00:00
+E003,Staff Security Engineer,4,Engineering,ON,15,0,3,3,2,Open,CISSP,2026-11-20 00:00:00
+E004,Head of Product,5,Product,ON,16,7,3,3,2,Open,,2026-11-20 00:00:00
+E005,"Engineering Manager, Platform",3,Engineering,ON,12,5,3,3,2,Interested,,2026-11-20 00:00:00
+E006,"Director of Engineering, Apps",5,Engineering,ON,17,8,3,3,3,Interested,,2026-11-15 00:00:00
+E007,"Director of Engineering, Infra",5,Engineering,BC,16,7,3,2,2,Not interested,,2026-11-15 00:00:00
+E008,Senior Engineering Manager,4,Engineering,ON,13,5,2,3,3,Interested,,2026-11-15 00:00:00
+E009,"Engineering Manager, Mobile",3,Engineering,ON,10,3,3,3,2,Open,,2026-11-15 00:00:00
+E014,Senior Site Reliability Engineer,3,Engineering,ON,10,3,3,3,3,Interested,CKA,2026-11-15 00:00:00
+E022,Senior Platform Engineer,3,Engineering,ON,9,0,3,2,3,Interested,CKA,2026-11-15 00:00:00
+E031,Platform Engineer II,2,Engineering,ON,5,1,2,2,2,Unknown,,2025-09-15 00:00:00
+E010,DevOps Engineer,2,Engineering,QC,7,0,2,2,2,Open,,2026-11-15 00:00:00
+E011,Technical Program Manager,3,Engineering,ON,11,2,3,2,2,Interested,PMP,2026-11-15 00:00:00
+E012,Senior Security Engineer,3,Engineering,ON,8,0,3,3,3,Interested,OSCP,2026-11-15 00:00:00
+E013,Security Analyst,2,Engineering,ON,4,0,3,2,2,Interested,Security+,2026-11-15 00:00:00
+E015,Senior Backend Engineer,3,Engineering,ON,9,0,2,3,2,Open,,2026-11-15 00:00:00
+E016,Group Product Manager,4,Product,ON,13,5,3,3,3,Interested,,2026-11-15 00:00:00
+E017,Senior Product Manager,3,Product,ON,9,1,3,3,3,Interested,,2026-11-15 00:00:00
+E018,Product Manager,2,Product,ON,5,0,2,2,2,Open,,2026-11-15 00:00:00
+E019,Director of Product Marketing,5,Marketing,ON,14,6,2,3,2,Interested,,2026-11-15 00:00:00
+E020,UX Research Lead,3,Design,ON,10,3,3,2,2,Open,,2026-11-15 00:00:00
+E021,Senior Data Engineer,3,Data,ON,9,2,3,3,2,Interested,,2026-11-15 00:00:00
+E023,Analytics Engineer,2,Data,ON,6,0,3,3,3,Interested,dbt,2026-11-15 00:00:00
+E024,Data Engineer II,2,Data,ON,4,0,2,2,2,Unknown,,2025-08-20 00:00:00
+E025,Privacy and Data Governance Analyst,2,Legal,ON,7,0,3,3,2,Interested,CIPP/C,2026-11-15 00:00:00
+E026,Machine Learning Engineer,3,Data,ON,8,1,3,2,3,Open,,2026-11-15 00:00:00
+E027,Customer Success Manager,2,Customer Success,ON,6,0,2,2,1,Interested,,2026-11-15 00:00:00
+E028,QA Automation Lead,3,Engineering,ON,11,3,2,2,1,Open,ISTQB,2026-11-15 00:00:00
+E029,Solutions Architect,4,Engineering,ON,12,1,3,3,2,Open,AWS SA Pro,2026-11-15 00:00:00
+E030,Junior Software Developer,1,Engineering,ON,1,0,2,2,2,Interested,,2026-11-15 00:00:00

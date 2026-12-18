@@ -1,0 +1,26 @@
+role_id,skill_name,required_level,weight
+R01,Engineering strategy,4,3
+R01,People leadership,4,3
+R01,Budget and hiring planning,3,2
+R01,Stakeholder communication,4,2
+R01,Cloud infrastructure / Kubernetes,3,1
+R02,Cloud infrastructure / Kubernetes,3,3
+R02,People leadership,3,3
+R02,Incident management,3,2
+R02,Stakeholder communication,3,2
+R02,Budget and hiring planning,2,1
+R03,Application security,4,3
+R03,Threat modeling,4,3
+R03,Cloud infrastructure / Kubernetes,3,2
+R03,Incident management,3,2
+R03,Stakeholder communication,3,1
+R04,Product strategy,4,3
+R04,Roadmap prioritization,4,3
+R04,Customer discovery,3,2
+R04,Stakeholder communication,4,2
+R04,People leadership,3,2
+R05,Data pipeline engineering,4,3
+R05,Data governance and privacy,3,3
+R05,SQL and data modeling,3,2
+R05,People leadership,3,2
+R05,Cloud infrastructure / Kubernetes,3,1

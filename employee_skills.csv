@@ -1,0 +1,157 @@
+employee_id,skill_name,current_level,evidence_source,assessed_date
+E001,Engineering strategy,4,Manager,2026-10-30 00:00:00
+E001,People leadership,4,Manager,2026-10-30 00:00:00
+E001,Budget and hiring planning,4,Manager,2026-10-30 00:00:00
+E001,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E001,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E002,Data pipeline engineering,4,Manager,2026-10-30 00:00:00
+E002,Data governance and privacy,4,Manager,2026-10-30 00:00:00
+E002,SQL and data modeling,4,Manager,2026-10-30 00:00:00
+E002,People leadership,3,Manager,2026-10-30 00:00:00
+E002,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E003,Application security,4,Manager,2026-10-30 00:00:00
+E003,Threat modeling,4,Manager,2026-10-30 00:00:00
+E003,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E003,Incident management,4,Manager,2026-10-30 00:00:00
+E003,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E004,Product strategy,4,Manager,2026-10-30 00:00:00
+E004,Roadmap prioritization,4,Manager,2026-10-30 00:00:00
+E004,Customer discovery,4,Manager,2026-10-30 00:00:00
+E004,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E004,People leadership,4,Manager,2026-10-30 00:00:00
+E005,Cloud infrastructure / Kubernetes,4,Manager,2026-10-30 00:00:00
+E005,People leadership,3,Manager,2026-10-30 00:00:00
+E005,Incident management,3,Manager,2026-10-30 00:00:00
+E005,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E005,Budget and hiring planning,3,Manager,2026-10-30 00:00:00
+E006,Engineering strategy,4,Manager,2026-10-30 00:00:00
+E006,People leadership,4,Manager,2026-10-30 00:00:00
+E006,Budget and hiring planning,3,Manager,2026-10-30 00:00:00
+E006,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E006,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E006,Incident management,3,Manager,2026-10-30 00:00:00
+E007,Engineering strategy,4,Manager,2026-10-30 00:00:00
+E007,People leadership,4,Manager,2026-10-30 00:00:00
+E007,Budget and hiring planning,3,Manager,2026-10-30 00:00:00
+E007,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E007,Cloud infrastructure / Kubernetes,4,Manager,2026-10-30 00:00:00
+E007,Incident management,4,Manager,2026-10-30 00:00:00
+E008,Engineering strategy,3,Manager,2026-10-30 00:00:00
+E008,People leadership,4,Manager,2026-10-30 00:00:00
+E008,Budget and hiring planning,2,Manager,2026-10-30 00:00:00
+E008,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E008,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E008,Incident management,3,Manager,2026-10-30 00:00:00
+E009,Engineering strategy,2,Manager,2026-10-30 00:00:00
+E009,People leadership,3,Manager,2026-10-30 00:00:00
+E009,Budget and hiring planning,2,Manager,2026-10-30 00:00:00
+E009,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E009,Cloud infrastructure / Kubernetes,2,Manager,2026-10-30 00:00:00
+E009,Incident management,2,Manager,2026-10-30 00:00:00
+E014,Cloud infrastructure / Kubernetes,4,Manager,2026-10-30 00:00:00
+E014,People leadership,3,Manager,2026-10-30 00:00:00
+E014,Incident management,3,Manager,2026-10-30 00:00:00
+E014,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E014,Budget and hiring planning,1,Manager,2026-10-30 00:00:00
+E022,Cloud infrastructure / Kubernetes,4,Manager,2026-10-30 00:00:00
+E022,People leadership,1,Manager,2026-10-30 00:00:00
+E022,Incident management,3,Manager,2026-10-30 00:00:00
+E022,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E022,Budget and hiring planning,0,Manager,2026-10-30 00:00:00
+E022,Application security,2,Manager,2026-10-30 00:00:00
+E031,Cloud infrastructure / Kubernetes,2,Manager,2025-08-20 00:00:00
+E031,People leadership,2,Manager,2025-08-20 00:00:00
+E031,Incident management,2,Manager,2025-08-20 00:00:00
+E031,Stakeholder communication,2,Manager,2025-08-20 00:00:00
+E031,Budget and hiring planning,1,Manager,2025-08-20 00:00:00
+E010,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E010,People leadership,0,Manager,2026-10-30 00:00:00
+E010,Incident management,3,Manager,2026-10-30 00:00:00
+E010,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E010,Budget and hiring planning,0,Manager,2026-10-30 00:00:00
+E011,Cloud infrastructure / Kubernetes,2,Manager,2026-10-30 00:00:00
+E011,People leadership,3,Manager,2026-10-30 00:00:00
+E011,Incident management,3,Manager,2026-10-30 00:00:00
+E011,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E011,Budget and hiring planning,3,Manager,2026-10-30 00:00:00
+E011,Roadmap prioritization,3,Manager,2026-10-30 00:00:00
+E012,Application security,3,Manager,2026-10-30 00:00:00
+E012,Threat modeling,2,Manager,2026-10-30 00:00:00
+E012,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E012,Incident management,3,Manager,2026-10-30 00:00:00
+E012,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E013,Application security,2,Manager,2026-10-30 00:00:00
+E013,Threat modeling,2,Manager,2026-10-30 00:00:00
+E013,Cloud infrastructure / Kubernetes,1,Manager,2026-10-30 00:00:00
+E013,Incident management,3,Manager,2026-10-30 00:00:00
+E013,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E015,Application security,2,Manager,2026-10-30 00:00:00
+E015,Threat modeling,1,Manager,2026-10-30 00:00:00
+E015,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E015,Incident management,2,Manager,2026-10-30 00:00:00
+E015,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E015,SQL and data modeling,3,Manager,2026-10-30 00:00:00
+E016,Product strategy,4,Manager,2026-10-30 00:00:00
+E016,Roadmap prioritization,4,Manager,2026-10-30 00:00:00
+E016,Customer discovery,3,Manager,2026-10-30 00:00:00
+E016,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E016,People leadership,3,Manager,2026-10-30 00:00:00
+E017,Product strategy,3,Manager,2026-10-30 00:00:00
+E017,Roadmap prioritization,3,Manager,2026-10-30 00:00:00
+E017,Customer discovery,4,Manager,2026-10-30 00:00:00
+E017,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E017,People leadership,1,Manager,2026-10-30 00:00:00
+E018,Product strategy,2,Manager,2026-10-30 00:00:00
+E018,Roadmap prioritization,3,Manager,2026-10-30 00:00:00
+E018,Customer discovery,3,Manager,2026-10-30 00:00:00
+E018,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E018,People leadership,0,Manager,2026-10-30 00:00:00
+E019,Product strategy,3,Manager,2026-10-30 00:00:00
+E019,Roadmap prioritization,2,Manager,2026-10-30 00:00:00
+E019,Customer discovery,3,Manager,2026-10-30 00:00:00
+E019,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E019,People leadership,4,Manager,2026-10-30 00:00:00
+E020,Product strategy,2,Manager,2026-10-30 00:00:00
+E020,Roadmap prioritization,2,Manager,2026-10-30 00:00:00
+E020,Customer discovery,4,Manager,2026-10-30 00:00:00
+E020,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E020,People leadership,3,Manager,2026-10-30 00:00:00
+E021,Data pipeline engineering,4,Manager,2026-10-30 00:00:00
+E021,Data governance and privacy,3,Manager,2026-10-30 00:00:00
+E021,SQL and data modeling,4,Manager,2026-10-30 00:00:00
+E021,People leadership,2,Manager,2026-10-30 00:00:00
+E021,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E023,Data pipeline engineering,3,Manager,2026-10-30 00:00:00
+E023,Data governance and privacy,2,Manager,2026-10-30 00:00:00
+E023,SQL and data modeling,4,Manager,2026-10-30 00:00:00
+E023,People leadership,0,Manager,2026-10-30 00:00:00
+E023,Cloud infrastructure / Kubernetes,2,Manager,2026-10-30 00:00:00
+E024,Data pipeline engineering,3,Manager,2025-08-20 00:00:00
+E024,Data governance and privacy,1,Manager,2025-08-20 00:00:00
+E024,SQL and data modeling,3,Manager,2025-08-20 00:00:00
+E024,People leadership,0,Manager,2025-08-20 00:00:00
+E024,Cloud infrastructure / Kubernetes,2,Manager,2025-08-20 00:00:00
+E025,Data pipeline engineering,1,Manager,2026-10-30 00:00:00
+E025,Data governance and privacy,4,Manager,2026-10-30 00:00:00
+E025,SQL and data modeling,2,Manager,2026-10-30 00:00:00
+E025,People leadership,1,Manager,2026-10-30 00:00:00
+E025,Cloud infrastructure / Kubernetes,0,Manager,2026-10-30 00:00:00
+E026,Data pipeline engineering,3,Manager,2026-10-30 00:00:00
+E026,Data governance and privacy,2,Manager,2026-10-30 00:00:00
+E026,SQL and data modeling,3,Manager,2026-10-30 00:00:00
+E026,People leadership,1,Manager,2026-10-30 00:00:00
+E026,Cloud infrastructure / Kubernetes,3,Manager,2026-10-30 00:00:00
+E027,Stakeholder communication,3,Manager,2026-10-30 00:00:00
+E027,Customer discovery,2,Manager,2026-10-30 00:00:00
+E028,People leadership,2,Manager,2026-10-30 00:00:00
+E028,Incident management,2,Manager,2026-10-30 00:00:00
+E028,Stakeholder communication,2,Manager,2026-10-30 00:00:00
+E028,Cloud infrastructure / Kubernetes,2,Manager,2026-10-30 00:00:00
+E029,Cloud infrastructure / Kubernetes,4,Manager,2026-10-30 00:00:00
+E029,Stakeholder communication,4,Manager,2026-10-30 00:00:00
+E029,Application security,2,Manager,2026-10-30 00:00:00
+E029,Incident management,2,Manager,2026-10-30 00:00:00
+E029,Engineering strategy,3,Manager,2026-10-30 00:00:00
+E029,Data pipeline engineering,2,Manager,2026-10-30 00:00:00
+E030,Cloud infrastructure / Kubernetes,1,Manager,2026-10-30 00:00:00
+E030,SQL and data modeling,1,Manager,2026-10-30 00:00:00

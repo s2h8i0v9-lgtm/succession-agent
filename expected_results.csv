@@ -1,0 +1,26 @@
+role_id,employee_id,match_score,readiness,top_gaps,flags
+R01,E006,100,Ready Now,,
+R01,E008,85.8,Ready Now,Engineering strategy (3/4); Budget and hiring planning (2/3); Stakeholder communication (3/4),
+R01,E009,69.6,Ready 1-2 years,Engineering strategy (2/4); People leadership (3/4); Budget and hiring planning (2/3),
+R01,E005,72,Ready 3-5 years,Engineering strategy (0/4); People leadership (3/4); Stakeholder communication (3/4),Incumbent of critical role R02: moving them creates a second vacancy
+R01,E011,64.6,Ready 3-5 years,Engineering strategy (0/4); People leadership (3/4); Cloud infrastructure / Kubernetes (2/3),
+R02,E014,97.7,Ready Now,Budget and hiring planning (1/2),
+R02,E011,88,Ready Now,Cloud infrastructure / Kubernetes (2/3),
+R02,E009,87.4,Ready Now,Cloud infrastructure / Kubernetes (2/3); Incident management (2/3),
+R02,E022,70.8,Ready 1-2 years,People leadership (1/3); Stakeholder communication (2/3); Budget and hiring planning (0/2),
+R02,E002,69.8,Ready 1-2 years,Incident management (0/3); Stakeholder communication (0/3); Budget and hiring planning (0/2),Incumbent of critical role R05: moving them creates a second vacancy
+R03,E012,86.3,Ready 1-2 years,Threat modeling (2/4); Application security (3/4); Stakeholder communication (2/3),
+R03,E013,65.3,Ready 1-2 years,Application security (2/4); Threat modeling (2/4); Cloud infrastructure / Kubernetes (1/3),
+R03,E022,74.5,Ready 3-5 years,Threat modeling (0/4); Application security (2/4); Stakeholder communication (2/3),
+R03,E029,71.5,Ready 3-5 years,Threat modeling (0/4); Application security (2/4); Incident management (2/3),
+R03,E015,69.9,Ready 3-5 years,Threat modeling (1/4); Application security (2/4); Incident management (2/3),
+R04,E016,100,Ready Now,,
+R04,E019,83.1,Ready 1-2 years,Roadmap prioritization (2/4); Product strategy (3/4),
+R04,E017,76.1,Ready 1-2 years,People leadership (1/3); Product strategy (3/4); Roadmap prioritization (3/4),
+R04,E020,73.8,Ready 1-2 years,Product strategy (2/4); Roadmap prioritization (2/4); Stakeholder communication (3/4),
+R04,E011,62.7,Ready 3-5 years,Product strategy (0/4); Customer discovery (0/3); Roadmap prioritization (3/4),
+R05,E021,92,Ready Now,People leadership (2/3),
+R05,E026,78.5,Ready 1-2 years,People leadership (1/3); Data pipeline engineering (3/4); Data governance and privacy (2/3),
+R05,E023,68.9,Ready 1-2 years,People leadership (0/3); Data pipeline engineering (3/4); Data governance and privacy (2/3),
+R05,E025,59.9,Ready 3-5 years,Data pipeline engineering (1/4); People leadership (1/3); Cloud infrastructure / Kubernetes (0/3),
+R05,E024,51.9,Ready 3-5 years,Data governance and privacy (1/3); People leadership (0/3); Data pipeline engineering (3/4),5 skill rating(s) older than 12 months; Stale employee record; Aspiration unknown: hold career conversation

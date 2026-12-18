@@ -1,0 +1,6 @@
+role_id,role_title,department,province,incumbent_employee_id,vacancy_risk,min_years_experience,min_leadership_years,leadership_level,role_level,last_reviewed
+R01,VP Engineering,Engineering,ON,E001,Moderate,15,6,VP,6,2026-12-01 00:00:00
+R02,"Engineering Manager, Platform",Engineering,ON,E005,High,8,2,Manager,3,2026-12-01 00:00:00
+R03,Staff Security Engineer,Engineering,ON,E003,High,10,0,IC,4,2026-12-01 00:00:00
+R04,Head of Product,Product,ON,E004,Moderate,12,4,Director,5,2026-12-01 00:00:00
+R05,Data Engineering Lead,Data,ON,E002,Low,8,2,Manager,3,2026-12-01 00:00:00
