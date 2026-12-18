@@ -45,18 +45,18 @@ Flags: stale ratings (over 365 days), stale employee record, unknown aspiration,
 
 ## Repository contents
 
-| Path | What it is |
+| File | What it is |
 |---|---|
-| `src/Code.gs` | The Apps Script (paste into Extensions › Apps Script) |
-| `data/succession-beta-synthetic.xlsx` | Ready-to-import synthetic workbook (5 roles, 31 employees) |
-| `data/*.csv` | The same synthetic tabs as CSV |
-| `data/expected_results.csv` | Answer key used to verify the scoring |
+| `Code.gs` | The Apps Script (paste into Extensions › Apps Script) |
+| `succession-beta-synthetic.xlsx` | Ready-to-import synthetic workbook (5 roles, 31 employees) |
+| `roles.csv`, `role_skills.csv`, `employees.csv`, `employee_skills.csv` | The same synthetic tabs as CSV |
+| `expected_results.csv` | Answer key used to verify the scoring |
 
 ## Setup (about 20 minutes)
 
-1. Upload `data/succession-beta-synthetic.xlsx` to Google Drive and open it with Google Sheets.
+1. Upload `succession-beta-synthetic.xlsx` to Google Drive and open it with Google Sheets.
 2. Add a tab named `Results` if it is missing (headers are in the workbook).
-3. Go to **Extensions › Apps Script**, delete the sample code and paste `src/Code.gs`. Save.
+3. Go to **Extensions › Apps Script**, delete the sample code and paste `Code.gs`. Save.
 4. Get a free API key at Google AI Studio.
 5. In Apps Script, open **Project Settings › Script Properties** and add `GEMINI_API_KEY` with your key. **Never paste the key into the code or the sheet.**
 6. Reload the sheet. Use **Succession Agent › Run matching for all roles** and approve the permissions (the script only accesses this one spreadsheet).
