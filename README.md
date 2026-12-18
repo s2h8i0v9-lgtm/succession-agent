@@ -67,7 +67,7 @@ Flags: stale ratings (over 365 days), stale employee record, unknown aspiration,
 - 4 of 5 roles have at least one Ready Now successor.
 - 1 role (Staff Security Engineer) has none.
 - 3 employees appear on more than one slate.
-- People leadership is the top gap in 10 of 25 slate rows.
+- People leadership is the most common gap (in 10 of 25 slate rows).
 
 ## Testing
 
